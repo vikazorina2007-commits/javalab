@@ -117,5 +117,3 @@ java BookingTests
 | **Бунина Ксения** | `BookingStatus.java`, `BookingTests.java`, `ConsolePrinter.java`, `FailureReason.java`, `Hall.java` | **5** |
 | **Залетова Юлия** | `Main.java`, `Screening.java`, `SeatStatus.java`, `Simulation.java` | **4** |
 | **Всего** | 14 файлов | **14** |
-
-Количество отражает число файлов, закреплённых за каждым участником, а не объём строк кода или оценку трудозатрат.
